@@ -1,13 +1,13 @@
 {
- "run_at": "2026-12-04T18:37:56+07:00",
+ "run_at": "2026-12-08T15:28:05+07:00",
  "list_source": "vndirect",
- "day": "2026-12-04",
- "traded": 558,
- "none": 153,
+ "day": "2026-12-08",
+ "traded": 545,
+ "none": 166,
  "failed": {},
  "list": 711,
- "new": 558,
+ "new": 545,
  "unsettled": [],
- "sessions": 38,
+ "sessions": 39,
  "first": "2026-09-30"
 }
