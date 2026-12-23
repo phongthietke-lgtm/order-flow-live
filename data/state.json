@@ -1,13 +1,18 @@
 {
- "run_at": "2026-12-22T22:47:25+07:00",
+ "run_at": "2026-12-23T22:42:14+07:00",
  "list_source": "vndirect",
- "day": "2026-12-22",
- "traded": 539,
- "none": 172,
- "failed": {},
+ "day": "2026-12-23",
+ "traded": 548,
+ "none": 159,
+ "failed": {
+  "CRE": "CRE: phiên thiếu tick (Σ KL 54,500 ≠ luỹ kế 61,200, 1 chỗ hụt)",
+  "CSM": "CSM: phiên thiếu tick (Σ KL 7,500 ≠ luỹ kế 7,800, 1 chỗ hụt)",
+  "CSV": "CSV: phiên thiếu tick (Σ KL 614,900 ≠ luỹ kế 618,600, 3 chỗ hụt)",
+  "TCX": "TCX/p1: peer closed connection without sending complete message body (incomplete chunked read)"
+ },
  "list": 711,
- "new": 539,
+ "new": 548,
  "unsettled": [],
- "sessions": 46,
+ "sessions": 47,
  "first": "2026-09-30"
 }
