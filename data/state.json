@@ -1,17 +1,13 @@
 {
- "run_at": "2026-12-23T22:56:32+07:00",
+ "run_at": "2026-12-24T22:37:55+07:00",
  "list_source": "vndirect",
- "day": "2026-12-23",
- "traded": 549,
- "none": 159,
- "failed": {
-  "CRE": "CRE: phiên thiếu tick (Σ KL 54,500 ≠ luỹ kế 61,200, 1 chỗ hụt)",
-  "CSM": "CSM: phiên thiếu tick (Σ KL 7,500 ≠ luỹ kế 7,800, 1 chỗ hụt)",
-  "CSV": "CSV: phiên thiếu tick (Σ KL 614,900 ≠ luỹ kế 618,600, 3 chỗ hụt)"
- },
+ "day": "2026-12-24",
+ "traded": 368,
+ "none": 343,
+ "failed": {},
  "list": 711,
- "new": 1,
+ "new": 368,
  "unsettled": [],
- "sessions": 47,
+ "sessions": 48,
  "first": "2026-09-30"
 }
