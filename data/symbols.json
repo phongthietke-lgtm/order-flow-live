@@ -1,5 +1,5 @@
 {
-"fetched_at": "2026-12-25T22:55:12+07:00",
+"fetched_at": "2026-12-29T23:27:36+07:00",
 "count": 711,
 "items": [
 {
@@ -59,7 +59,7 @@
 },
 {
 "symbol": "ADC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Mĩ thuật và Truyền thông "
 },
 {
@@ -94,22 +94,22 @@
 },
 {
 "symbol": "ALT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần văn hoá Tân Bình "
 },
 {
 "symbol": "AMC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Khoáng sản Á Châu"
 },
 {
 "symbol": "AME",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Alphanam E&C"
 },
 {
 "symbol": "AMV",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sản xuất kinh doanh dược và Trang thiết bị y tế Việt Mỹ"
 },
 {
@@ -139,17 +139,17 @@
 },
 {
 "symbol": "API",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư Châu Á - Thái Bình Dương"
 },
 {
 "symbol": "APS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Chứng khoán Châu Á - Thái Bình Dương"
 },
 {
 "symbol": "ARM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xuất nhập khẩu Hàng không"
 },
 {
@@ -174,12 +174,12 @@
 },
 {
 "symbol": "ATS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần tập đoàn đầu tư ATS"
 },
 {
 "symbol": "BAB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Ngân hàng Thương mại cổ phần Bắc Á"
 },
 {
@@ -189,17 +189,17 @@
 },
 {
 "symbol": "BAX",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thống Nhất"
 },
 {
 "symbol": "BBS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần VICEM Bao bì Bút Sơn"
 },
 {
 "symbol": "BCC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xi măng Bỉm Sơn"
 },
 {
@@ -209,7 +209,7 @@
 },
 {
 "symbol": "BCF",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thực phẩm Bích Chi"
 },
 {
@@ -219,7 +219,7 @@
 },
 {
 "symbol": "BED",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sách và Thiết bị trường học Đà Nẵng"
 },
 {
@@ -244,7 +244,7 @@
 },
 {
 "symbol": "BKC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Khoáng sản Bắc Kạn "
 },
 {
@@ -274,12 +274,12 @@
 },
 {
 "symbol": "BNA",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN ĐẦU TƯ BẢO NGỌC"
 },
 {
 "symbol": "BPC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Vicem Bao bì Bỉm sơn"
 },
 {
@@ -304,7 +304,7 @@
 },
 {
 "symbol": "BTS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xi măng Vicem Bút Sơn"
 },
 {
@@ -314,7 +314,7 @@
 },
 {
 "symbol": "BTW",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cấp nước Bến Thành"
 },
 {
@@ -329,7 +329,7 @@
 },
 {
 "symbol": "BVS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Chứng khoán Bảo Việt"
 },
 {
@@ -339,7 +339,7 @@
 },
 {
 "symbol": "BXH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Vicem Bao bì Hải Phòng"
 },
 {
@@ -354,27 +354,27 @@
 },
 {
 "symbol": "C69",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Xây dựng 1369"
 },
 {
 "symbol": "CAG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cảng An Giang"
 },
 {
 "symbol": "CAN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đồ hộp Hạ Long"
 },
 {
 "symbol": "CAP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Lâm nông sản thực phẩm Yên Bái"
 },
 {
 "symbol": "CAR",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn Giáo dục Trí Việt"
 },
 {
@@ -394,7 +394,7 @@
 },
 {
 "symbol": "CCR",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cảng Cam Ranh "
 },
 {
@@ -404,17 +404,17 @@
 },
 {
 "symbol": "CDN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cảng Đà Nẵng"
 },
 {
 "symbol": "CEO",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập Đoàn C.E.O"
 },
 {
 "symbol": "CET",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CÔNG TY CỔ PHẦN HTC HOLDING"
 },
 {
@@ -424,7 +424,7 @@
 },
 {
 "symbol": "CIA",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dịch vụ Sân bay Quốc tế Cam Ranh"
 },
 {
@@ -439,7 +439,7 @@
 },
 {
 "symbol": "CJC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cơ điện Miền Trung (CEMC)"
 },
 {
@@ -449,7 +449,7 @@
 },
 {
 "symbol": "CKV",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần COKYVINA "
 },
 {
@@ -459,7 +459,7 @@
 },
 {
 "symbol": "CLH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần xi măng La Hiên - VVMI"
 },
 {
@@ -469,7 +469,7 @@
 },
 {
 "symbol": "CLM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Xuất nhập khẩu Than - Vinacomin"
 },
 {
@@ -479,7 +479,7 @@
 },
 {
 "symbol": "CMC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư CMC "
 },
 {
@@ -489,7 +489,7 @@
 },
 {
 "symbol": "CMS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Tập đoàn CMH Việt Nam"
 },
 {
@@ -514,7 +514,7 @@
 },
 {
 "symbol": "CPC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thuốc sát trùng Cần Thơ"
 },
 {
@@ -534,7 +534,7 @@
 },
 {
 "symbol": "CSC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Tập đoàn COTANA"
 },
 {
@@ -544,7 +544,7 @@
 },
 {
 "symbol": "CST",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Than Cao Sơn - TKV"
 },
 {
@@ -554,7 +554,7 @@
 },
 {
 "symbol": "CTB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Chế tạo Bơm Hải Dương "
 },
 {
@@ -579,7 +579,7 @@
 },
 {
 "symbol": "CTP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Tập đoàn CTP Group"
 },
 {
@@ -594,7 +594,7 @@
 },
 {
 "symbol": "CTT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần chế tạo máy - VINACOMIN"
 },
 {
@@ -604,12 +604,12 @@
 },
 {
 "symbol": "CX8",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Xây lắp Contrexim số 8 "
 },
 {
 "symbol": "D11",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Địa ốc 11"
 },
 {
@@ -619,12 +619,12 @@
 },
 {
 "symbol": "DAD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Phát triển giáo dục Đà Nẵng "
 },
 {
 "symbol": "DAE",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sách Giáo Dục tại TP Đà Nẵng"
 },
 {
@@ -654,7 +654,7 @@
 },
 {
 "symbol": "DC2",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư phát triển - Xây dựng (DIC) số 2"
 },
 {
@@ -704,12 +704,12 @@
 },
 {
 "symbol": "DHP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Điện Cơ Hải Phòng"
 },
 {
 "symbol": "DHT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dược phẩm Hà Tây "
 },
 {
@@ -719,12 +719,12 @@
 },
 {
 "symbol": "DIH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư Phát triển Xây dựng Hội An"
 },
 {
 "symbol": "DL1",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần tập đoàn Alpha Seven"
 },
 {
@@ -744,17 +744,17 @@
 },
 {
 "symbol": "DNC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Điện nước lắp máy Hải Phòng"
 },
 {
 "symbol": "DNP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần DNP Holding"
 },
 {
 "symbol": "DP3",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dược phẩm Trung ương 3"
 },
 {
@@ -794,7 +794,7 @@
 },
 {
 "symbol": "DS3",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Quản lý Đường sông số 3"
 },
 {
@@ -819,7 +819,7 @@
 },
 {
 "symbol": "DST",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư Sao Thăng Long"
 },
 {
@@ -829,17 +829,17 @@
 },
 {
 "symbol": "DTD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư Phát triển Thành Đạt"
 },
 {
 "symbol": "DTG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dược phẩm Tipharco"
 },
 {
 "symbol": "DTK",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng công ty Điện lực TKV - CTCP"
 },
 {
@@ -854,7 +854,7 @@
 },
 {
 "symbol": "DVM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần dược liệu Việt Nam"
 },
 {
@@ -874,7 +874,7 @@
 },
 {
 "symbol": "DXP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cảng Đoạn Xá"
 },
 {
@@ -889,12 +889,12 @@
 },
 {
 "symbol": "EBS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sách Giáo Dục tại TP Hà Nội"
 },
 {
 "symbol": "ECI",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn ECI"
 },
 {
@@ -909,7 +909,7 @@
 },
 {
 "symbol": "EID",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Phát triển giáo dục Hà Nội"
 },
 {
@@ -934,7 +934,7 @@
 },
 {
 "symbol": "EVS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công Ty Cổ Phần Chứng Khoán EVS – Chi Nhánh Nguyễn Trãi"
 },
 {
@@ -954,7 +954,7 @@
 },
 {
 "symbol": "FID",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần đầu tư và phát triển doanh nghiệp Việt Nam "
 },
 {
@@ -1004,7 +1004,7 @@
 },
 {
 "symbol": "GDW",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cấp nước Gia Định"
 },
 {
@@ -1034,7 +1034,7 @@
 },
 {
 "symbol": "GIC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CÔNG TY CỔ PHẦN VSC GREEN LOGISTICS"
 },
 {
@@ -1044,17 +1044,17 @@
 },
 {
 "symbol": "GKM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần GKM Holdings"
 },
 {
 "symbol": "GLT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Kỹ thuật điện toàn cầu"
 },
 {
 "symbol": "GMA",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần G-AUTOMOBILE"
 },
 {
@@ -1069,7 +1069,7 @@
 },
 {
 "symbol": "GMX",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Gạch Ngói Gốm Xây dựng Mỹ Xuân"
 },
 {
@@ -1089,7 +1089,7 @@
 },
 {
 "symbol": "HAD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bia Hà Nội - Hải Dương"
 },
 {
@@ -1119,7 +1119,7 @@
 },
 {
 "symbol": "HAT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thương mại Bia Hà Nội "
 },
 {
@@ -1129,12 +1129,12 @@
 },
 {
 "symbol": "HBS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Chứng khoán Hòa Bình"
 },
 {
 "symbol": "HCC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bê tông Hòa Cẩm - Intimex"
 },
 {
@@ -1149,12 +1149,12 @@
 },
 {
 "symbol": "HCT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thương mại - Dịch vụ - Vận tải xi măng Hải Phòng"
 },
 {
 "symbol": "HDA",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Hãng sơn Đông Á"
 },
 {
@@ -1174,17 +1174,17 @@
 },
 {
 "symbol": "HEV",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sách Đại học - Dạy nghề"
 },
 {
 "symbol": "HGM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cơ khí và Khoáng sản Hà Giang "
 },
 {
 "symbol": "HHC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bánh kẹo Hải Hà"
 },
 {
@@ -1219,22 +1219,22 @@
 },
 {
 "symbol": "HJS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thủy điện Nậm Mu "
 },
 {
 "symbol": "HKT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần QP Holdings"
 },
 {
 "symbol": "HLC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Than Hà Lầm - Vinacomin"
 },
 {
 "symbol": "HLD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Phát triển Bất động sản HUDLAND"
 },
 {
@@ -1244,12 +1244,12 @@
 },
 {
 "symbol": "HMH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Hải Minh "
 },
 {
 "symbol": "HMR",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Đá Hoàng Mai"
 },
 {
@@ -1259,7 +1259,7 @@
 },
 {
 "symbol": "HOM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xi măng Vicem Hoàng Mai"
 },
 {
@@ -1304,7 +1304,7 @@
 },
 {
 "symbol": "HTC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thương mại Hóc Môn"
 },
 {
@@ -1344,7 +1344,7 @@
 },
 {
 "symbol": "HUT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần TASCO "
 },
 {
@@ -1359,12 +1359,12 @@
 },
 {
 "symbol": "HVT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Hóa chất Việt Trì"
 },
 {
 "symbol": "ICG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xây dựng sông Hồng "
 },
 {
@@ -1374,7 +1374,7 @@
 },
 {
 "symbol": "IDC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng Công ty IDICO - CTCP"
 },
 {
@@ -1384,12 +1384,12 @@
 },
 {
 "symbol": "IDJ",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Đầu tư IDJ Việt Nam"
 },
 {
 "symbol": "IDV",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Phát triển hạ tầng Vĩnh Phúc"
 },
 {
@@ -1409,17 +1409,17 @@
 },
 {
 "symbol": "INC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tư vấn Đầu tư IDICO"
 },
 {
 "symbol": "INN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bao bì và In nông nghiệp "
 },
 {
 "symbol": "IPA",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn đầu tư I.P.A"
 },
 {
@@ -1434,12 +1434,12 @@
 },
 {
 "symbol": "ITQ",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn Thiên Quang"
 },
 {
 "symbol": "IVS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công Ty Cổ Phần Chứng Khoán Guotai Haitong (Việt Nam) – Chi Nhánh Hồ Chí Minh"
 },
 {
@@ -1464,7 +1464,7 @@
 },
 {
 "symbol": "KDM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần tập đoàn GCL"
 },
 {
@@ -1479,12 +1479,12 @@
 },
 {
 "symbol": "KHS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Kiên Hùng"
 },
 {
 "symbol": "KKC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn Thành Thái"
 },
 {
@@ -1499,7 +1499,7 @@
 },
 {
 "symbol": "KMT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Kim khí Miền Trung "
 },
 {
@@ -1514,27 +1514,27 @@
 },
 {
 "symbol": "KSD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Đầu tư DNA"
 },
 {
 "symbol": "KSF",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Tập đoàn Sunshine"
 },
 {
 "symbol": "KST",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần KASATI"
 },
 {
 "symbol": "KSV",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng công ty Khoáng sản TKV - CTCP"
 },
 {
 "symbol": "KTS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đường Kon Tum "
 },
 {
@@ -1544,17 +1544,17 @@
 },
 {
 "symbol": "L14",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Licogi 14"
 },
 {
 "symbol": "L18",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Xây dựng số 18"
 },
 {
 "symbol": "L40",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Xây dựng 40 "
 },
 {
@@ -1564,12 +1564,12 @@
 },
 {
 "symbol": "LAS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Supe Phốt phát và Hóa chất Lâm Thao"
 },
 {
 "symbol": "LBE",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ LVA"
 },
 {
@@ -1579,7 +1579,7 @@
 },
 {
 "symbol": "LCD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Lắp máy - Thí nghiệm cơ điện"
 },
 {
@@ -1594,7 +1594,7 @@
 },
 {
 "symbol": "LDP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dược Lâm Đồng - Ladophar"
 },
 {
@@ -1609,7 +1609,7 @@
 },
 {
 "symbol": "LHC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Xây dựng Thủy lợi Lâm Đồng"
 },
 {
@@ -1619,7 +1619,7 @@
 },
 {
 "symbol": "LIG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Licogi 13"
 },
 {
@@ -1649,12 +1649,12 @@
 },
 {
 "symbol": "MAC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ Phần Tập Đoàn Macstar"
 },
 {
 "symbol": "MAS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dịch vụ hàng không sân bay Đà Nẵng "
 },
 {
@@ -1664,22 +1664,22 @@
 },
 {
 "symbol": "MBG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn MBG"
 },
 {
 "symbol": "MBS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần chứng khoán MB"
 },
 {
 "symbol": "MCC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Gạch Ngói Cao Cấp"
 },
 {
 "symbol": "MCF",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xây lắp Cơ khí và Lương thực Thực phẩm (Mecofood)"
 },
 {
@@ -1694,7 +1694,7 @@
 },
 {
 "symbol": "MCO",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần đầu tư và xây dựng BDC Việt Nam"
 },
 {
@@ -1704,7 +1704,7 @@
 },
 {
 "symbol": "MDC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Than Mông Dương - Vinacomin"
 },
 {
@@ -1714,12 +1714,12 @@
 },
 {
 "symbol": "MED",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CÔNG TY CỔ PHẦN DƯỢC TRUNG ƯƠNG MEDIPLANTEX"
 },
 {
 "symbol": "MEL",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thép Mê Lin"
 },
 {
@@ -1729,7 +1729,7 @@
 },
 {
 "symbol": "MIC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Kỹ nghệ khoáng sản Quảng Nam"
 },
 {
@@ -1739,7 +1739,7 @@
 },
 {
 "symbol": "MKV",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dược thú y Cai Lậy "
 },
 {
@@ -1759,12 +1759,12 @@
 },
 {
 "symbol": "MST",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần đầu tư MST"
 },
 {
 "symbol": "MVB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng công ty Công nghiệp mỏ Việt Bắc TKV_CTCP"
 },
 {
@@ -1789,12 +1789,12 @@
 },
 {
 "symbol": "NAG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn Nagakawa"
 },
 {
 "symbol": "NAP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cảng Nghệ Tĩnh"
 },
 {
@@ -1809,17 +1809,17 @@
 },
 {
 "symbol": "NBC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Than Núi Béo - Vinacomin "
 },
 {
 "symbol": "NBP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Nhiệt điện Ninh Bình"
 },
 {
 "symbol": "NBW",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cấp nước Nhà Bè"
 },
 {
@@ -1829,22 +1829,22 @@
 },
 {
 "symbol": "NDN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư Phát triển Nhà Đà Nẵng"
 },
 {
 "symbol": "NDX",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xây lắp Phát triển Nhà Đà Nẵng"
 },
 {
 "symbol": "NET",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bột giặt Net"
 },
 {
 "symbol": "NFC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Phân lân Ninh Bình "
 },
 {
@@ -1854,7 +1854,7 @@
 },
 {
 "symbol": "NHC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần gạch ngói Nhị Hiệp "
 },
 {
@@ -1889,7 +1889,7 @@
 },
 {
 "symbol": "NRC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công Ty Cổ Phần Tập Đoàn Bất Động Sản Quốc Gia"
 },
 {
@@ -1899,12 +1899,12 @@
 },
 {
 "symbol": "NSH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn Nhôm Sông Hồng Shalumi"
 },
 {
 "symbol": "NST",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Ngân Sơn "
 },
 {
@@ -1919,7 +1919,7 @@
 },
 {
 "symbol": "NTH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Thủy điện Nước trong"
 },
 {
@@ -1929,12 +1929,12 @@
 },
 {
 "symbol": "NTP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Nhựa Thiếu niên Tiền Phong "
 },
 {
 "symbol": "NVB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Ngân hàng Thương mại Cổ phần Quốc Dân "
 },
 {
@@ -1954,7 +1954,7 @@
 },
 {
 "symbol": "OCH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần One Capital Hospitality"
 },
 {
@@ -1964,7 +1964,7 @@
 },
 {
 "symbol": "ONE",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Công nghệ ONE"
 },
 {
@@ -1989,7 +1989,7 @@
 },
 {
 "symbol": "PBP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bao bì Dầu khí Việt Nam"
 },
 {
@@ -1999,22 +1999,22 @@
 },
 {
 "symbol": "PCE",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Phân bón và Hóa chất Dầu khí Miền Trung"
 },
 {
 "symbol": "PCH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công Ty Cổ Phần Picomat Holding"
 },
 {
 "symbol": "PCT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần vận tải biển Global Pacific"
 },
 {
 "symbol": "PDB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cố phần tập đoàn đầu tư DIN Capital"
 },
 {
@@ -2034,7 +2034,7 @@
 },
 {
 "symbol": "PEN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xây lắp III Petrolimex"
 },
 {
@@ -2059,17 +2059,17 @@
 },
 {
 "symbol": "PGN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Phụ Gia Nhựa"
 },
 {
 "symbol": "PGS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần kinh doanh khí miền nam"
 },
 {
 "symbol": "PGT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần PGT Holdings"
 },
 {
@@ -2084,7 +2084,7 @@
 },
 {
 "symbol": "PHN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Pin Hà Nội"
 },
 {
@@ -2094,12 +2094,12 @@
 },
 {
 "symbol": "PIA",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Tin học Viễn thông Petrolimex"
 },
 {
 "symbol": "PIC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư Điện lực 3"
 },
 {
@@ -2109,7 +2109,7 @@
 },
 {
 "symbol": "PJC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thương mại và Vận tải Petrolimex Hà Nội"
 },
 {
@@ -2119,7 +2119,7 @@
 },
 {
 "symbol": "PLC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng Công ty Hóa dầu Petrolimex - CTCP"
 },
 {
@@ -2134,12 +2134,12 @@
 },
 {
 "symbol": "PMB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Phân bón và Hóa chất Dầu khí miền Bắc "
 },
 {
 "symbol": "PMC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dược phẩm dược liệu Pharmedic "
 },
 {
@@ -2149,12 +2149,12 @@
 },
 {
 "symbol": "PMP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bao bì Đạm Phú Mỹ"
 },
 {
 "symbol": "PMS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cơ khí Xăng dầu"
 },
 {
@@ -2169,7 +2169,7 @@
 },
 {
 "symbol": "POT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thiết bị Bưu Điện"
 },
 {
@@ -2184,62 +2184,62 @@
 },
 {
 "symbol": "PPE",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tư vấn đầu tư PP Enterprise"
 },
 {
 "symbol": "PPP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dược phẩm Phong Phú"
 },
 {
 "symbol": "PPS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dịch vụ kỹ thuật Điện lực Dầu khí Việt Nam "
 },
 {
 "symbol": "PPT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CTCP Petro Times"
 },
 {
 "symbol": "PPY",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xăng dầu Dầu khí Phú Yên"
 },
 {
 "symbol": "PRC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Portserco"
 },
 {
 "symbol": "PRE",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng công ty cổ phần Tái bảo hiểm Hà Nội"
 },
 {
 "symbol": "PSC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Vận tải và Dịch vụ Petrolimex Sài Gòn "
 },
 {
 "symbol": "PSD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dịch vụ Phân phối Tổng hợp Dầu khí "
 },
 {
 "symbol": "PSE",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Phân Bón và Hóa Chất Dầu Khí Đông Nam Bộ "
 },
 {
 "symbol": "PSI",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Chứng khoán Dầu khí"
 },
 {
 "symbol": "PSW",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Phân bón và Hóa chất dầu khí Tây Nam Bộ"
 },
 {
@@ -2254,12 +2254,12 @@
 },
 {
 "symbol": "PTD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thiết kế - Xây dựng - Thương mại Phúc Thịnh"
 },
 {
 "symbol": "PTI",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng Công ty Cổ phần bảo hiểm bưu điện"
 },
 {
@@ -2269,27 +2269,27 @@
 },
 {
 "symbol": "PTS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Vận tải và Dịch vụ Petrolimex Hải Phòng"
 },
 {
 "symbol": "PTX",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Vận tải và Dịch vụ Petrolimex Nghệ Tĩnh"
 },
 {
 "symbol": "PV2",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công Ty Cổ Phần Genea Capital"
 },
 {
 "symbol": "PVB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bọc Ống Dầu khí Việt Nam "
 },
 {
 "symbol": "PVC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng công ty Hóa chất và Dịch vụ Dầu khí - CTCP (PVChem)"
 },
 {
@@ -2299,12 +2299,12 @@
 },
 {
 "symbol": "PVG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CÔNG TY CỔ PHẦN KINH DOANH LPG VIỆT NAM"
 },
 {
 "symbol": "PVI",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần PVI"
 },
 {
@@ -2314,7 +2314,7 @@
 },
 {
 "symbol": "PVS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng Công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam"
 },
 {
@@ -2329,7 +2329,7 @@
 },
 {
 "symbol": "QHD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần que hàn điện Việt Đức"
 },
 {
@@ -2339,12 +2339,12 @@
 },
 {
 "symbol": "QST",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sách và Thiết bị trường học Quảng Ninh"
 },
 {
 "symbol": "QTC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Công trình giao thông Vận tải Quảng Nam"
 },
 {
@@ -2354,7 +2354,7 @@
 },
 {
 "symbol": "RCL",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Địa ốc Chợ Lớn"
 },
 {
@@ -2374,12 +2374,12 @@
 },
 {
 "symbol": "S55",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sông Đà 505"
 },
 {
 "symbol": "S99",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần SCI"
 },
 {
@@ -2389,7 +2389,7 @@
 },
 {
 "symbol": "SAF",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Lương thực Thực phẩm SAFOCO"
 },
 {
@@ -2429,12 +2429,12 @@
 },
 {
 "symbol": "SCG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn Xây dựng SCG"
 },
 {
 "symbol": "SCI",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần SCI E&C"
 },
 {
@@ -2449,42 +2449,42 @@
 },
 {
 "symbol": "SD5",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sông Đà 5"
 },
 {
 "symbol": "SD9",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sông Đà 9"
 },
 {
 "symbol": "SDC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tư vấn sông Đà"
 },
 {
 "symbol": "SDG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần SADICO Cần Thơ"
 },
 {
 "symbol": "SDN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sơn Đồng Nai"
 },
 {
 "symbol": "SDU",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư xây dựng và Phát triển đô thị Sông Đà"
 },
 {
 "symbol": "SEB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Phát triển điện miền Trung"
 },
 {
 "symbol": "SED",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Phát triển giáo dục Phương Nam "
 },
 {
@@ -2504,22 +2504,22 @@
 },
 {
 "symbol": "SFN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dệt lưới Sài Gòn "
 },
 {
 "symbol": "SGC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xuất nhập khẩu Sa Giang"
 },
 {
 "symbol": "SGD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sách Giáo dục tại Thành phố Hồ Chí Minh"
 },
 {
 "symbol": "SGH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Khách sạn Sài Gòn"
 },
 {
@@ -2549,7 +2549,7 @@
 },
 {
 "symbol": "SHE",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Phát triển năng lượng Sơn Hà"
 },
 {
@@ -2559,7 +2559,7 @@
 },
 {
 "symbol": "SHN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư Tổng hợp Hà Nội"
 },
 {
@@ -2569,7 +2569,7 @@
 },
 {
 "symbol": "SHS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Chứng khoán Sài Gòn Hà Nội "
 },
 {
@@ -2579,7 +2579,7 @@
 },
 {
 "symbol": "SJ1",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Nông nghiệp Hùng Hậu"
 },
 {
@@ -2589,7 +2589,7 @@
 },
 {
 "symbol": "SJE",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sông Đà 11"
 },
 {
@@ -2604,7 +2604,7 @@
 },
 {
 "symbol": "SLS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Mía đường Sơn La "
 },
 {
@@ -2624,17 +2624,17 @@
 },
 {
 "symbol": "SMN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần sách và thiết bị giáo dục miền Nam "
 },
 {
 "symbol": "SMT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sametel"
 },
 {
 "symbol": "SPC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bảo vệ thực vật Sài Gòn"
 },
 {
@@ -2644,7 +2644,7 @@
 },
 {
 "symbol": "SRA",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sara Việt Nam "
 },
 {
@@ -2674,7 +2674,7 @@
 },
 {
 "symbol": "SSM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Chế tạo kết cấu thép VNECO.SSM"
 },
 {
@@ -2689,7 +2689,7 @@
 },
 {
 "symbol": "STC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sách và Thiết bị trường học TP Hồ Chí Minh "
 },
 {
@@ -2704,7 +2704,7 @@
 },
 {
 "symbol": "STP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần công nghiệp thương mại Sông Đà"
 },
 {
@@ -2719,7 +2719,7 @@
 },
 {
 "symbol": "SVN",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Tập đoàn Vexilla Việt Nam"
 },
 {
@@ -2729,7 +2729,7 @@
 },
 {
 "symbol": "SZB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Sonadezi Long Bình"
 },
 {
@@ -2744,7 +2744,7 @@
 },
 {
 "symbol": "TA9",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xây lắp Thành An 96"
 },
 {
@@ -2804,7 +2804,7 @@
 },
 {
 "symbol": "TD6",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Than Đèo Nai - Cọc Sáu - TKV"
 },
 {
@@ -2834,7 +2834,7 @@
 },
 {
 "symbol": "TDT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Phát triển TDT"
 },
 {
@@ -2849,22 +2849,22 @@
 },
 {
 "symbol": "TET",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công Ty Cổ Phần Bất Động Sản Pristie"
 },
 {
 "symbol": "TFC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Trang"
 },
 {
 "symbol": "THB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bia Hà Nội - Thanh Hóa"
 },
 {
 "symbol": "THD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CÔNG TY CỔ PHẦN THAIHOLDINGS"
 },
 {
@@ -2874,17 +2874,17 @@
 },
 {
 "symbol": "THS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thanh Hoa - Sông Đà"
 },
 {
 "symbol": "THT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần than Hà Tu – Vinacomin"
 },
 {
 "symbol": "TIG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn Đầu tư Thăng long"
 },
 {
@@ -2899,12 +2899,12 @@
 },
 {
 "symbol": "TJC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Dịch vụ Vận tải và Thương mại "
 },
 {
 "symbol": "TKU",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Công nghiệp Tung Kuang"
 },
 {
@@ -2924,12 +2924,12 @@
 },
 {
 "symbol": "TMB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Kinh doanh Than miền Bắc - Vinacomin"
 },
 {
 "symbol": "TMC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thương mại Xuất nhập khẩu Thủ Đức"
 },
 {
@@ -2949,7 +2949,7 @@
 },
 {
 "symbol": "TMX",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Vicem Thương mại xi măng "
 },
 {
@@ -2964,7 +2964,7 @@
 },
 {
 "symbol": "TNG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Thương mại TNG"
 },
 {
@@ -2984,7 +2984,7 @@
 },
 {
 "symbol": "TOT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Transimex Logistics"
 },
 {
@@ -2999,7 +2999,7 @@
 },
 {
 "symbol": "TPP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công Ty Cổ Phần Tân Phú Việt Nam"
 },
 {
@@ -3019,7 +3019,7 @@
 },
 {
 "symbol": "TSB",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Ắc quy Tia sáng"
 },
 {
@@ -3034,7 +3034,7 @@
 },
 {
 "symbol": "TTC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Gạch men Thanh Thanh"
 },
 {
@@ -3049,17 +3049,17 @@
 },
 {
 "symbol": "TTH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thương mại và Dịch vụ Tiến Thành"
 },
 {
 "symbol": "TTL",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng công ty xây dựng Thăng Long - Công ty cổ phần"
 },
 {
 "symbol": "TTT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Du lịch - Thương mại Tây Ninh"
 },
 {
@@ -3069,12 +3069,12 @@
 },
 {
 "symbol": "TV3",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tư vấn xây dựng điện 3"
 },
 {
 "symbol": "TV4",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tư vấn xây dựng điện 4"
 },
 {
@@ -3084,12 +3084,12 @@
 },
 {
 "symbol": "TVC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Tập đoàn Quản lý Tài sản T-Corp"
 },
 {
 "symbol": "TVD",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần than Vàng Danh - Vinacomin "
 },
 {
@@ -3104,7 +3104,7 @@
 },
 {
 "symbol": "TXM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần VICEM Thạch cao Xi măng"
 },
 {
@@ -3119,17 +3119,17 @@
 },
 {
 "symbol": "UNI",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Phát triển Sao Mai Việt"
 },
 {
 "symbol": "V12",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CTCP Xây dựng số 12"
 },
 {
 "symbol": "V21",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần vinaconex21"
 },
 {
@@ -3144,37 +3144,37 @@
 },
 {
 "symbol": "VBC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Nhựa - Bao bì Vinh "
 },
 {
 "symbol": "VC1",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xây dựng số 1 "
 },
 {
 "symbol": "VC2",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Xây dựng VINA2"
 },
 {
 "symbol": "VC3",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN NAM MÊ KÔNG"
 },
 {
 "symbol": "VC6",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Xây dựng và Đầu tư Visicons"
 },
 {
 "symbol": "VC7",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN BGI"
 },
 {
 "symbol": "VC9",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xây dựng số 9 "
 },
 {
@@ -3189,7 +3189,7 @@
 },
 {
 "symbol": "VCC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Vinaconex 25"
 },
 {
@@ -3214,17 +3214,17 @@
 },
 {
 "symbol": "VCM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần BV Life"
 },
 {
 "symbol": "VCS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần VICOSTONE"
 },
 {
 "symbol": "VDL",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thực phẩm Lâm Đồng "
 },
 {
@@ -3239,17 +3239,17 @@
 },
 {
 "symbol": "VE1",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xây dựng điện VNECO 1 "
 },
 {
 "symbol": "VE3",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Xây dựng điện VNECO 3 "
 },
 {
 "symbol": "VE4",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần xây dựng điện VNECO 4 "
 },
 {
@@ -3259,7 +3259,7 @@
 },
 {
 "symbol": "VFS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần chứng khoán Nhất Việt"
 },
 {
@@ -3269,12 +3269,12 @@
 },
 {
 "symbol": "VGP",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Cảng rau quả"
 },
 {
 "symbol": "VGS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Ống thép Việt Đức VG PIPE"
 },
 {
@@ -3284,12 +3284,12 @@
 },
 {
 "symbol": "VHE",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần Dược liệu và Thực phẩm Việt Nam"
 },
 {
 "symbol": "VHL",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Viglacera Hạ Long"
 },
 {
@@ -3314,12 +3314,12 @@
 },
 {
 "symbol": "VIF",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng công ty Lâm nghiệp Việt Nam - Công ty cổ phần"
 },
 {
 "symbol": "VIG",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Chứng khoán Thương mại và Công nghiệp Việt Nam (VICS) "
 },
 {
@@ -3329,7 +3329,7 @@
 },
 {
 "symbol": "VIT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Viglacera Tiên Sơn "
 },
 {
@@ -3344,12 +3344,12 @@
 },
 {
 "symbol": "VLA",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đầu tư và Phát triển Công nghệ Văn Lang"
 },
 {
 "symbol": "VMC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần VIMECO"
 },
 {
@@ -3359,12 +3359,12 @@
 },
 {
 "symbol": "VMS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Phát triển Hàng hải"
 },
 {
 "symbol": "VNC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn Vinacontrol"
 },
 {
@@ -3374,7 +3374,7 @@
 },
 {
 "symbol": "VNF",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần VINAFREIGHT"
 },
 {
@@ -3394,7 +3394,7 @@
 },
 {
 "symbol": "VNR",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Tổng Công ty Cổ phần tái bảo hiểm quốc gia Việt Nam"
 },
 {
@@ -3404,7 +3404,7 @@
 },
 {
 "symbol": "VNT",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Giao nhận Vận tải Ngoại thương"
 },
 {
@@ -3464,7 +3464,7 @@
 },
 {
 "symbol": "VSA",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Đại lý Hàng hải Việt Nam"
 },
 {
@@ -3484,7 +3484,7 @@
 },
 {
 "symbol": "VSM",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Container Miền Trung"
 },
 {
@@ -3494,17 +3494,17 @@
 },
 {
 "symbol": "VTC",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần viễn thông VTC"
 },
 {
 "symbol": "VTH",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần tập đoàn Việt Thái"
 },
 {
 "symbol": "VTJ",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Thương mại và Đầu tư VI NA TA BA"
 },
 {
@@ -3519,12 +3519,12 @@
 },
 {
 "symbol": "VTV",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "CÔNG TY CỔ PHẦN NĂNG LƯỢNG VÀ MÔI TRƯỜNG VICEM"
 },
 {
 "symbol": "VTZ",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Sản xuất và Thương mại Nhựa Việt Thành"
 },
 {
@@ -3534,17 +3534,17 @@
 },
 {
 "symbol": "WCS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Bến xe miền Tây"
 },
 {
 "symbol": "WSS",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty Cổ phần Chứng khoán phố Wall"
 },
 {
 "symbol": "X20",
-"exchange": "HNX",
+"exchange": "HOSE",
 "company_name": "Công ty cổ phần X20"
 },
 {
