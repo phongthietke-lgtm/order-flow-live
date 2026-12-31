@@ -1,6 +1,6 @@
 {
-"fetched_at": "2026-12-30T22:58:52+07:00",
-"count": 711,
+"fetched_at": "2026-12-31T23:17:56+07:00",
+"count": 712,
 "items": [
 {
 "symbol": "AAA",
@@ -1171,6 +1171,11 @@
 "symbol": "HDG",
 "exchange": "HOSE",
 "company_name": "Công ty Cổ phần Tập đoàn Hà Đô"
+},
+{
+"symbol": "HDX",
+"exchange": "HOSE",
+"company_name": "Công ty cổ phần Chứng khoán HD"
 },
 {
 "symbol": "HEV",
